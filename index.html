@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#26332e">
+  <meta name="description" content="Cantinho da Lagoa: hospedagem acolhedora em Lagoa Santa, Minas Gerais, com acesso prático à Lagoa Central e ao Aeroporto de Confins.">
+  <title>Cantinho da Lagoa | Hospedagem em Lagoa Santa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#26332e;--muted:#69736d;--cream:#f7f6f1;--line:#e8e6de;--wood:#b18b68;--white:#fff;--green:#315b49}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{height:76px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:rgba(247,246,241,.94);position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}
+    .nav{display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{font-family:"Playfair Display",serif;font-size:22px;font-weight:600;letter-spacing:.2px}.brand span{color:var(--wood)}
+    .navlinks{display:flex;gap:26px;color:#58645d;font-size:13px}.lang-switch{display:flex;gap:4px;background:#eae8df;padding:4px;border-radius:999px}.lang-switch button{border:0;background:transparent;color:var(--ink);font:700 11px "DM Sans",sans-serif;padding:7px 9px;border-radius:999px;cursor:pointer}.lang-switch button.active{background:var(--ink);color:white}.navlinks a:hover{color:var(--wood)}
+    .nav-cta,.btn{display:inline-flex;justify-content:center;align-items:center;border-radius:999px;padding:13px 21px;font-weight:700;font-size:13px;transition:.2s}
+    .nav-cta,.btn-dark{background:var(--ink);color:white}.nav-cta:hover,.btn-dark:hover{background:var(--green);transform:translateY(-2px)}
+    .hero{padding:54px 0 30px}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:10px;font-weight:700;color:var(--wood)}
+    h1,h2,h3{font-family:"Playfair Display",serif;font-weight:600}h1{font-size:clamp(38px,6vw,66px);line-height:1.05;max-width:720px;margin:14px 0 16px;letter-spacing:-1.2px}
+    .intro{color:var(--muted);font-size:16px;line-height:1.75;max-width:620px;margin:0 0 24px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn-outline{border:1px solid #c9c8bf;background:transparent}.btn-outline:hover{background:#eeece4}
+    .hero-grid{display:grid;grid-template-columns:1.45fr 1fr;grid-template-rows:220px 220px;gap:12px;margin-top:36px}
+    .hero-grid img{width:100%;height:100%;object-fit:cover;border-radius:14px;display:block}.hero-grid .main{grid-row:span 2}
+    .facts{display:flex;gap:26px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid var(--line);color:#58645d;font-size:13px}
+    .facts span{display:flex;align-items:center;gap:8px}.facts b{color:var(--ink)}
+    section{padding:76px 0}.section-head{max-width:640px;margin-bottom:30px}h2{font-size:clamp(30px,4vw,43px);margin:10px 0 12px} .sub{color:var(--muted);line-height:1.75;margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about-photo{height:440px;width:100%;object-fit:cover;border-radius:16px}
+    .feature-list{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}.feature{padding:16px;background:white;border:1px solid var(--line);border-radius:12px}.feature strong{display:block;font-size:13px;margin-bottom:5px}.feature small{color:var(--muted);font-size:12px;line-height:1.5}
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:180px;gap:12px}.gallery button{border:0;padding:0;background:none;cursor:pointer;overflow:hidden;border-radius:12px}.gallery button:first-child{grid-column:span 2;grid-row:span 2}.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .35s}.gallery button:hover img{transform:scale(1.045)}
+    .location{background:#ecebe4}.location-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.place-card{background:white;padding:28px;border-radius:16px;border:1px solid var(--line)}.place-card ul{padding-left:19px;color:var(--muted);line-height:2;font-size:14px}
+    .booking{background:var(--ink);color:white;text-align:center;padding:72px 20px}.booking h2{max-width:650px;margin:12px auto}.booking p{color:#d3d9d4;max-width:560px;margin:0 auto 25px;line-height:1.7}.booking-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.booking .btn-light{background:#fff;color:var(--ink)}.booking .btn-green{background:#3b8762;color:white}.booking .btn:hover{transform:translateY(-2px)}
+    footer{padding:28px 0;color:var(--muted);font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+
+    .host-section{background:#fff}
+    .host-card{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px;background:var(--cream);border:1px solid var(--line);border-radius:16px}
+    .host-intro{display:flex;align-items:center;gap:18px}
+    .host-photo{width:112px;height:112px;flex:0 0 112px;object-fit:cover;border-radius:50%;border:4px solid #fff;box-shadow:0 4px 18px rgba(0,0,0,.10)}
+    .host-card h3{font-size:24px;margin:0 0 7px}
+    .host-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.65;max-width:560px}
+    .host-link{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;border-radius:999px;background:var(--ink);color:white;padding:13px 20px;font-size:13px;font-weight:700}
+    .host-link:hover{background:var(--green)}
+    @media(max-width:760px){.host-card{align-items:flex-start;flex-direction:column}.host-link{width:100%}}
+    .lightbox{position:fixed;inset:0;background:rgba(10,15,13,.92);display:none;align-items:center;justify-content:center;z-index:30;padding:24px}.lightbox.open{display:flex}.lightbox img{max-width:min(100%,1000px);max-height:86vh;object-fit:contain;border-radius:8px}.close{position:absolute;right:25px;top:18px;color:white;font-size:34px;background:none;border:0;cursor:pointer}
+    @media(max-width:760px){.navlinks{display:none}.hero{padding-top:38px}.hero-grid{grid-template-columns:1fr 1fr;grid-template-rows:180px 140px}.hero-grid .main{grid-row:span 2}.facts{gap:15px}.about-grid,.location-grid{grid-template-columns:1fr;gap:25px}.about-photo{height:300px}.gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:145px}.gallery button:first-child{grid-column:span 2;grid-row:span 1}section{padding:55px 0}.feature-list{gap:10px}.feature{padding:13px}}
+    @media(max-width:420px){.wrap{width:min(100% - 28px,1120px)}.brand{font-size:19px}.nav-cta{padding:11px 14px;font-size:11px}.hero-grid{grid-template-rows:150px 115px}.facts{font-size:11px}.btn{width:100%}}
+  
+.host-trigger{background:none;border:0;padding:0;cursor:pointer;display:grid;justify-items:center;gap:5px;color:inherit;font:inherit;flex-shrink:0}.host-trigger span{font-size:12px;text-decoration:underline}.host-trigger img{transition:transform .2s}.host-trigger:hover img{transform:scale(1.05)}
+#hostDialog{position:fixed;inset:0;margin:auto;width:min(460px,calc(100% - 32px));max-height:calc(100% - 32px);overflow:auto;box-sizing:border-box;border:0;border-radius:28px;padding:24px;background:#fff;color:#24352e;box-shadow:0 24px 90px #0004;z-index:9999}#hostDialog::backdrop{background:#0008;backdrop-filter:blur(3px)}#hostDialog[open]{animation:hostIn .24s ease-out}@keyframes hostIn{from{opacity:0;transform:translateY(15px) scale(.97)}to{opacity:1;transform:none}}.host-dismiss{display:block;margin:0 0 12px auto;border:0;background:#f1f3ef;border-radius:50%;width:38px;height:38px;font-size:24px;cursor:pointer;color:#24352e}.host-profile-panel{background:linear-gradient(135deg,#174b43,#427c69);color:white;border-radius:22px;padding:24px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}.host-profile-panel img{width:100px;height:100px;object-fit:cover;border-radius:50%;border:3px solid #ffffffb0}.host-profile-panel h2{font-size:30px;margin:0;color:white}.host-profile-panel p{margin:5px 0 0;color:white;font-size:14px}.host-profile-copy{padding:20px 4px 8px;line-height:1.6}.host-profile-copy h3{margin:0 0 8px}.host-profile-copy a{color:#174b43;font-weight:700}@media(prefers-reduced-motion:reduce){#hostDialog[open]{animation:none}.host-trigger img{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#">Cantinho <span>da Lagoa</span></a>
+  <nav class="navlinks"><a href="#apartamento" data-pt="O apartamento" data-en="The apartment">O apartamento</a><a href="#galeria" data-pt="Galeria" data-en="Gallery">Galeria</a><a href="#localizacao" data-pt="Localização" data-en="Location">Localização</a></nav>
+  <div class="lang-switch" aria-label="Language"><button type="button" class="active" data-lang="pt">PT</button><button type="button" data-lang="en">EN</button></div>
+  <a class="nav-cta" href="#reservas" data-pt="Consultar datas" data-en="Check dates">Consultar datas</a>
+</div></header>
+
+<main>
+  <div class="wrap hero">
+    <div class="eyebrow" data-pt="Lagoa Santa · Minas Gerais" data-en="Lagoa Santa · Minas Gerais">Lagoa Santa · Minas Gerais</div>
+    <h1 data-pt="Seu cantinho de conforto em Lagoa Santa." data-en="Your cozy place to stay in Lagoa Santa.">Seu cantinho de conforto em Lagoa Santa.</h1>
+    <p class="intro" data-pt="Um apartamento completo, acolhedor e bem localizado para você aproveitar sua estadia com praticidade — seja a passeio, a trabalho ou para estar perto de quem importa." data-en="A fully equipped, welcoming apartment in a convenient location, ideal for a practical and comfortable stay — whether you are visiting, working or spending time with loved ones.">Um apartamento completo, acolhedor e bem localizado para você aproveitar sua estadia com praticidade — seja a passeio, a trabalho ou para estar perto de quem importa.</p>
+    <div class="hero-actions">
+      <a class="btn btn-dark" href="https://www.airbnb.com.br/rooms/1816741906344563135" target="_blank" rel="noopener" data-pt="Reservar pelo Airbnb ↗" data-en="Book on Airbnb ↗">Reservar pelo Airbnb ↗</a>
+      <a class="btn btn-outline" href="#reservas" data-pt="Falar sobre uma reserva" data-en="Ask about a booking">Falar sobre uma reserva</a>
+    </div>
+    <div class="hero-grid">
+      <img class="main" src="assets/foto-12.webp" alt="Sala de estar e jantar do apartamento">
+      <img src="assets/foto-07.jpg" alt="Quarto preparado para hóspedes">
+      <img src="assets/foto-05.webp" alt="Banheiro com box de vidro">
+    </div>
+    <div class="facts">
+      <span>♙ <b data-pt="Até 6 hóspedes" data-en="Up to 6 guests">Até 6 hóspedes</b></span><span>▤ <b data-pt="2 quartos" data-en="2 bedrooms">2 quartos</b></span><span>⌂ <b data-pt="5 camas" data-en="5 beds">5 camas</b></span><span>♨ <b data-pt="1 banheiro" data-en="1 bathroom">1 banheiro</b></span>
+    </div>
+  </div>
+
+  <section id="apartamento"><div class="wrap about-grid">
+    <div>
+      <div class="eyebrow" data-pt="Conforto em cada detalhe" data-en="Comfort in every detail">Conforto em cada detalhe</div>
+      <h2 data-pt="Um espaço pensado para você se sentir em casa." data-en="A space designed to feel like home.">Um espaço pensado para você se sentir em casa.</h2>
+      <p class="sub" data-pt="Ambientes mobiliados e organizados para uma estadia tranquila. A cozinha equipada ajuda na rotina, a sala é convidativa para descansar e os quartos acomodam grupos e famílias." data-en="Furnished, thoughtfully arranged spaces for a relaxing stay. The equipped kitchen makes everyday routines easier, the living room is perfect for unwinding, and the bedrooms accommodate families and groups.">Ambientes mobiliados e organizados para uma estadia tranquila. A cozinha equipada ajuda na rotina, a sala é convidativa para descansar e os quartos acomodam grupos e famílias.</p>
+      <div class="feature-list">
+        <div class="feature"><strong data-pt="🍳 Cozinha equipada" data-en="🍳 Equipped kitchen">🍳 Cozinha equipada</strong><small data-pt="Geladeira, fogão com forno, micro-ondas e utensílios." data-en="Refrigerator, stove and oven, microwave, and kitchen utensils.">Geladeira, fogão com forno, micro-ondas e utensílios.</small></div>
+        <div class="feature"><strong data-pt="📶 Wi-Fi e TV" data-en="📶 Wi-Fi and TV">📶 Wi-Fi e TV</strong><small data-pt="Conectividade e entretenimento durante a estadia." data-en="Stay connected and entertained throughout your visit.">Conectividade e entretenimento durante a estadia.</small></div>
+        <div class="feature"><strong data-pt="🛏️ Até 6 pessoas" data-en="🛏️ Up to 6 guests">🛏️ Até 6 pessoas</strong><small data-pt="2 quartos, cama de casal, solteiro, beliche e sofá-cama." data-en="2 bedrooms, with a double bed, single bed, bunk bed and sofa bed.">2 quartos, cama de casal, solteiro, beliche e sofá-cama.</small></div>
+        <div class="feature"><strong data-pt="🧺 Enxoval disponível" data-en="🧺 Bed linen and towels">🧺 Enxoval disponível</strong><small data-pt="Roupas de cama, travesseiros, cobertores e toalhas." data-en="Bed linen, pillows, blankets and towels.">Roupas de cama, travesseiros, cobertores e toalhas.</small></div>
+        <div class="feature"><strong data-pt="🚗 Estacionamento" data-en="🚗 Parking">🚗 Estacionamento</strong><small data-pt="Estacionamento gratuito no local." data-en="Free on-site parking.">Estacionamento gratuito no local.</small></div>
+        <div class="feature"><strong data-pt="🏢 Praticidade" data-en="🏢 Convenience">🏢 Praticidade</strong><small data-pt="Elevador e minimercado no prédio." data-en="Elevator and a mini-market in the building.">Elevador e minimercado no prédio.</small></div>
+      </div>
+    </div>
+    <img class="about-photo" src="assets/foto-02.webp" alt="Ambiente integrado de sala e jantar">
+  </div></section>
+
+  <section id="galeria" style="background:#fff"><div class="wrap">
+    <div class="section-head"><div class="eyebrow" data-pt="Galeria de fotos" data-en="Photo gallery">Galeria de fotos</div><h2 data-pt="Conheça os ambientes." data-en="Explore the apartment.">Conheça os ambientes.</h2><p class="sub" data-pt="Veja alguns detalhes do apartamento e escolha seu próximo lugar para descansar." data-en="Take a look around and discover your next place to relax.">Veja alguns detalhes do apartamento e escolha seu próximo lugar para descansar.</p></div>
+    <div class="gallery" id="gallery">
+      <button data-img="assets/foto-02.webp"><img src="assets/foto-02.webp" alt="Sala integrada com cozinha"></button>
+      <button data-img="assets/foto-01.webp"><img src="assets/foto-01.webp" alt="Cozinha com geladeira e fogão"></button>
+      <button data-img="assets/foto-03.webp"><img src="assets/foto-03.webp" alt="Banheiro do apartamento"></button>
+      <button data-img="assets/foto-04.webp"><img src="assets/foto-04.webp" alt="Mesa posta para refeições"></button>
+      <button data-img="assets/foto-05.webp"><img src="assets/foto-05.webp" alt="Detalhes do banheiro"></button>
+      <button data-img="assets/foto-06.webp"><img src="assets/foto-06.webp" alt="Bancada da cozinha"></button>
+      <button data-img="assets/foto-07.jpg"><img src="assets/foto-07.jpg" alt="Quarto com cama preparada"></button>
+      <button data-img="assets/foto-08.jpg"><img src="assets/foto-08.jpg" alt="Mesa de jantar"></button>
+      <button data-img="assets/foto-09.jpg"><img src="assets/foto-09.jpg" alt="Quarto com janela"></button>
+      <button data-img="assets/foto-10.jpg"><img src="assets/foto-10.jpg" alt="Sala e mesa de jantar"></button>
+      <button data-img="assets/foto-11.jpg"><img src="assets/foto-11.jpg" alt="Cozinha e eletrodomésticos"></button>
+      <button data-img="assets/foto-12.webp"><img src="assets/foto-12.webp" alt="Sala e jantar em ambiente integrado"></button>
+    </div>
+  </div></section>
+
+  <section class="location" id="localizacao"><div class="wrap location-grid">
+    <div><div class="eyebrow" data-pt="Uma localização prática" data-en="A convenient location">Uma localização prática</div><h2 data-pt="Descubra Lagoa Santa." data-en="Discover Lagoa Santa.">Descubra Lagoa Santa.</h2><p class="sub" data-pt="O apartamento fica na região do Residencial Lagoa dos Diamantes, em Lagoa Santa, com acesso conveniente ao centro, à Lagoa Central e ao Aeroporto Internacional de Confins." data-en="The apartment is in the Residencial Lagoa dos Diamantes area of Lagoa Santa, with convenient access to downtown, Lagoa Central and Belo Horizonte International Airport (Confins).">O apartamento fica na região do Residencial Lagoa dos Diamantes, em Lagoa Santa, com acesso conveniente ao centro, à Lagoa Central e ao Aeroporto Internacional de Confins.</p></div>
+    <div class="place-card"><strong data-pt="Nas proximidades" data-en="Nearby">Nas proximidades</strong><ul>
+      <li data-pt="Cerca de 5 minutos do Centro de Lagoa Santa" data-en="About 5 minutes from Lagoa Santa town center">Cerca de 5 minutos do Centro de Lagoa Santa</li>
+      <li data-pt="Aproximadamente 7 minutos da Lagoa Central" data-en="Approximately 7 minutes from Lagoa Central">Aproximadamente 7 minutos da Lagoa Central</li>
+      <li data-pt="Em torno de 15 a 20 minutos do Aeroporto de Confins, conforme o trânsito" data-en="Around 15–20 minutes from Confins Airport, depending on traffic">Em torno de 15 a 20 minutos do Aeroporto de Confins, conforme o trânsito</li>
+      <li data-pt="Ponto de ônibus em frente ao condomínio" data-en="Bus stop in front of the condominium">Ponto de ônibus em frente ao condomínio</li>
+      <li data-pt="Restaurantes e comércios nas proximidades" data-en="Restaurants and shops nearby">Restaurantes e comércios nas proximidades</li>
+    </ul><div style="margin-top:18px;border-radius:12px;overflow:hidden;border:1px solid var(--line)"><iframe title="Mapa de Lagoa Santa" src="https://www.google.com/maps?q=Residencial+Parque+Lagoa+dos+Diamantes,+Lagoa+Santa,+MG&output=embed" width="100%" height="260" style="border:0;display:block" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div><p style="font-size:12px;margin:10px 0 0;color:var(--muted)" data-pt="Mapa de referência da região. A localização exata do apartamento não é exibida por privacidade." data-en="Area reference map. The apartment's exact location is not shown for privacy.">Mapa de referência da região. A localização exata do apartamento não é exibida por privacidade.</p><a href="https://www.google.com/maps/search/?api=1&query=Residencial+Parque+Lagoa+dos+Diamantes%2C+Lagoa+Santa%2C+MG" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;font-weight:700;font-size:13px" data-pt="Abrir mapa no Google Maps ↗" data-en="Open map in Google Maps ↗">Abrir mapa no Google Maps ↗</a></div>
+  </div></section>
+
+
+  <section class="host-section" id="anfitria"><div class="wrap">
+    <div class="section-head"><div class="eyebrow" data-pt="Hospitalidade" data-en="Hospitality">Hospitalidade</div><h2 data-pt="Quem recebe você." data-en="Meet your hosts.">Quem recebe você.</h2><p class="sub" data-pt="Conheça quem cuida da sua estadia e recebe você no Cantinho da Lagoa." data-en="Meet the people taking care of your stay at Cantinho da Lagoa.">Conheça quem cuida da sua estadia e recebe você no Cantinho da Lagoa.</p></div>
+    <div class="host-card"><div class="host-intro"><button type="button" class="host-trigger" id="hostOpen" aria-haspopup="dialog" aria-controls="hostDialog"><img class="host-photo" src="assets/anfitrias.webp" alt="Jovana"><span data-pt="Ver perfil" data-en="View profile">Ver perfil</span></button><div><h3 data-pt="Jovana · Anfitriã" data-en="Jovana · Host">Jovana · Anfitriã</h3><p data-pt="Estamos felizes em receber você! Veja também nosso perfil no Airbnb." data-en="We are happy to welcome you! You can also visit our Airbnb profile.">Estamos felizes em receber você! Veja também nosso perfil no Airbnb.</p></div></div><a class="host-link" href="https://www.airbnb.com.br/users/profile/1783019407637164333?previous_page_name=PdpHomeMarketplace" target="_blank" rel="noopener" data-pt="Ver perfil no Airbnb ↗" data-en="View Airbnb profile ↗">Ver perfil no Airbnb ↗</a></div>
+  </div></section>
+
+  <section class="booking" id="reservas">
+    <div class="eyebrow" style="color:#d0ad88" data-pt="Sua próxima estadia começa aqui" data-en="Your next stay starts here">Sua próxima estadia começa aqui</div>
+    <h2 data-pt="Pronto para conhecer Lagoa Santa?" data-en="Ready to discover Lagoa Santa?">Pronto para conhecer Lagoa Santa?</h2>
+    <p data-pt="Consulte a disponibilidade e escolha a forma mais prática de fazer sua reserva." data-en="Check availability and choose the easiest way to book your stay.">Consulte a disponibilidade e escolha a forma mais prática de fazer sua reserva.</p>
+    <div class="booking-actions">
+      <a class="btn btn-light" href="https://www.airbnb.com.br/rooms/1816741906344563135" target="_blank" rel="noopener" data-pt="Ver disponibilidade no Airbnb ↗" data-en="Check availability on Airbnb ↗">Ver disponibilidade no Airbnb ↗</a>
+      <a class="btn btn-green" href="javascript:void(0)" id="whatsappBtn" data-pt="Consultar pelo WhatsApp" data-en="Ask via WhatsApp">Consultar pelo WhatsApp</a>
+    </div>
+    <p id="whatsappNote" style="font-size:12px;margin-top:18px;opacity:.8" data-pt="WhatsApp: (31) 99290-5799 · Atendimento direto com o anfitrião." data-en="WhatsApp: +55 31 99290-5799 · Contact the host directly.">WhatsApp: (31) 99290-5799 · Atendimento direto com o anfitrião.</p>
+  </section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> Cantinho da Lagoa</span><span data-pt="Conforto, praticidade e acolhimento em Minas Gerais." data-en="Comfort, convenience and warm hospitality in Minas Gerais.">Conforto, praticidade e acolhimento em Minas Gerais.</span></div></footer>
+<div class="lightbox" id="lightbox"><button class="close" aria-label="Fechar">&times;</button><img src="" alt="Foto ampliada"></div>
+<dialog id="hostDialog" aria-labelledby="hostName"><button class="host-dismiss" id="hostClose" type="button" aria-label="Fechar / Close">×</button><div class="host-profile-panel"><img src="assets/anfitrias.webp" alt="Jovana"><div><h2 id="hostName">Jovana</h2><p data-pt="Anfitriã do Cantinho da Lagoa" data-en="Host at Cantinho da Lagoa">Anfitriã do Cantinho da Lagoa</p></div></div><div class="host-profile-copy"><h3 data-pt="Conheça sua anfitriã" data-en="Meet your host">Conheça sua anfitriã</h3><p data-pt="Seja bem-vindo ao Cantinho da Lagoa! Conheça o perfil da sua anfitriã e saiba mais sobre a hospedagem." data-en="Welcome to Cantinho da Lagoa! Visit your host’s profile to learn more about your stay.">Seja bem-vindo ao Cantinho da Lagoa! Conheça o perfil da sua anfitriã e saiba mais sobre a hospedagem.</p><a href="https://www.airbnb.com.br/users/profile/1783019407637164333?previous_page_name=PdpHomeMarketplace" target="_blank" rel="noopener" data-pt="Ver perfil no Airbnb ↗" data-en="View Airbnb profile ↗">Ver perfil no Airbnb ↗</a></div></dialog>
+<script>
+  const languageButtons = document.querySelectorAll("[data-lang]");
+  function setLanguage(lang) {
+    document.documentElement.lang = lang === "en" ? "en" : "pt-BR";
+    document.querySelectorAll("[data-pt][data-en]").forEach(el => {
+      el.textContent = el.getAttribute(`data-${lang}`);
+    });
+    languageButtons.forEach(button => button.classList.toggle("active", button.dataset.lang === lang));
+    localStorage.setItem("site-language", lang);
+  }
+  languageButtons.forEach(button => button.addEventListener("click", () => setLanguage(button.dataset.lang)));
+  setLanguage("pt");
+  // WhatsApp do Cantinho da Lagoa: Brasil (55) + DDD (31) + número.
+  const WHATSAPP_NUMBER = "5531992905799";
+  document.getElementById("year").textContent = new Date().getFullYear();
+  document.getElementById("whatsappBtn").addEventListener("click", () => {
+    const msg = encodeURIComponent(document.documentElement.lang === "en" ? "Hello! I would like to check the apartment availability in Lagoa Santa." : "Olá! Gostaria de consultar a disponibilidade do apartamento em Lagoa Santa.");
+    window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, "_blank", "noopener");
+  });
+  const lb=document.getElementById("lightbox");
+  document.querySelectorAll("#gallery button").forEach(b=>b.addEventListener("click",()=>{lb.querySelector("img").src=b.dataset.img;lb.classList.add("open")}));
+  lb.addEventListener("click",e=>{if(e.target===lb||e.target.classList.contains("close"))lb.classList.remove("open")});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape")lb.classList.remove("open")});
+
+ const hostDialog=document.getElementById('hostDialog');
+ const hostOpen=document.getElementById('hostOpen');
+ hostOpen.addEventListener('click',()=>hostDialog.showModal());
+ document.getElementById('hostClose').addEventListener('click',()=>hostDialog.close());
+ hostDialog.addEventListener('click',e=>{if(e.target===hostDialog){const r=hostDialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)hostDialog.close();}});
+ hostDialog.addEventListener('close',()=>hostOpen.focus());
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+CANTINHO DA LAGOA - SITE DE HOSPEDAGEM
+
+Como abrir:
+1. Extraia todos os arquivos para uma pasta.
+2. Mantenha a pasta "assets" junto do arquivo index.html.
+3. Abra o arquivo index.html no navegador (Chrome, Edge ou Firefox).
+
+O site agora possui versão em português e inglês. Use os botões PT / EN no topo para alternar o idioma.
+
+O botão de reserva abre o anúncio do Airbnb.
+O botão do WhatsApp já está configurado para (31) 99290-5799. Ao clicar, o hóspede será direcionado para a conversa com uma mensagem inicial em português ou inglês, conforme o idioma selecionado no site.
+
+As informações de comodidades e distâncias devem ser conferidas pelo anfitrião antes da publicação.
+
+
+O site agora se chama Cantinho da Lagoa e inclui um mini mapa de referência da Lagoa Central em Lagoa Santa. O mapa mostra a região, não o endereço exato do apartamento.
+
+O mini mapa agora usa o Residencial Lagoa dos Diamantes como referência aproximada. O número do imóvel e o endereço completo não são exibidos no site público, para preservar a privacidade.
+
+
+ATUALIZACAO: esta versao inclui a secao "Quem recebe voce / Meet your host", com link para o perfil publico informado no Airbnb. A foto ainda nao foi incorporada porque o Airbnb nao liberou a imagem para consulta automatica.
+
+Foto das anfitriãs: carregada a partir do Google Drive. Para aparecer aos visitantes, mantenha o compartilhamento do arquivo configurado como “Qualquer pessoa com o link – Leitor”.
